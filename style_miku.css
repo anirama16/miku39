@@ -1,0 +1,997 @@
+@charset "UTF-8";
+/*==================RESET===================*/
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color:blue;
+}
+ul {
+    list-style: none;
+}
+#wrap {
+    width: 100%;
+}
+/*==================RESET===================*/
+
+
+/*==================HEADER===================*/
+header {
+    width: 100%;
+    height: 80px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+}
+header ul {
+    display: flex;
+    gap: 60px;
+    font-family: "Prompt", serif;
+    margin:10px;
+    font-size:24px;
+}
+h2 { /*올어바웃하츠네미쿠*/
+    font-family: "Doto", sans-serif;
+    color:blue;
+}
+/*==================HEADER===================*/
+
+
+
+/*==================CONTAINER===================*/
+#container {
+    width: 100%;
+    height:auto;
+    background: white;
+}
+
+
+/*미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포*/
+.miku { /*미쿠타이포*/
+    display: flex;
+    font-size:80px;
+    color:rgb(196, 238, 255);
+    text-align:right;
+    justify-content: space-between;
+}
+.miku img {
+    width: 500px; 
+    height: 750px;
+    margin-left: 110px;
+    padding: 60px;
+    
+}
+
+.miku li:nth-child(1) {
+    font-family: "Prompt", serif;
+    font-weight:200;
+}
+.miku li:nth-child(2) {
+    font-family: "Pixelify Sans", serif;
+    font-weight:200;
+}
+.miku li:nth-child(3) {
+    font-family: "Doto", sans-serif;
+    font-weight:600;
+}
+.miku li:nth-child(4) {
+    font-family: "Jacquard 12", serif;
+}
+.miku li:nth-child(5) {
+    font-family: "Prompt", serif;
+    font-weight:200;
+}
+.miku li:nth-child(6) {
+    font-family: "Pixelify Sans", serif;
+    font-weight:200;
+}
+.miku li:nth-child(7) {
+    font-family: "Doto", sans-serif;
+    font-weight:600;
+}
+.miku li:nth-child(8) {
+    font-family: "Jacquard 12", serif;
+}
+/*미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포미쿠타이포*/
+
+
+
+
+
+
+
+
+/*메인페이지1메인페이지1메인페이지1메인페이지1메인페이지1메인페이지1메인페이지1메인페이지1*/
+/*후이즈하츠네미쿠?!*/
+
+
+
+#container h2 {
+    text-align: center;
+    font-size: 4rem;
+    color:rgb(24, 169, 236);
+    font-family: "Kanit", serif;
+    font-weight: 400;
+    padding: 20px;
+    margin-top: 20px;
+    padding-top: 30px;
+}
+
+.grid {
+    justify-content:center;
+    display:grid;
+    margin:auto;
+    width:900px;
+    height:auto;
+    border-radius:15px;
+    grid-gap:16px;
+    grid-template-columns: repeat(3,300px);
+    grid-template-rows: 200px 100px 100px;
+    grid-template-areas:
+    'a b b'
+    'a c d'
+    'a c e';
+    padding: 20px;
+}
+
+.grid li {
+    border:1px solid rgb(33, 148, 194);
+    padding: 32px 32px;
+    font-size:16px;
+    gap:16px;
+    text-align:center;
+    font-family: "Doto", serif;
+    font-weight: 400px;
+    border-radius:40px;
+    color:rgb(201, 9, 102);
+    display:flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+}
+
+.grid li:nth-child(1) {
+    grid-area:a;
+}
+
+.grid li:nth-child(1) span {
+    margin-top: 16px; 
+    font-size: 16px; 
+    text-align: center; 
+}
+/*li에 앱솔루트주고 글씨는 따로불러줘야함. span같은거 */
+
+
+
+
+
+.grid li:nth-child(1) img { /*appearance*/
+    margin: auto;
+    height: 90%;
+    object-fit: cover; 
+    align-items: center;
+    justify-content: center;
+}
+
+.grid li:nth-child(2) { /*identity*/
+    grid-area:b;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    padding: 32px;
+}
+
+.grid li:nth-child(2) span { /*meaning*/
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color:rgb(70, 180, 220);
+    width: 100%;
+    text-align: center;
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.grid li:nth-child(3){ /*profile*/
+    grid-area:c;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    padding: 24px;
+    
+}
+.grid li:nth-child(3) table { /*profile*/
+    color:rgb(70, 180, 220);
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-size: 14px;
+    align-items:center;
+}
+
+td {
+    padding: 1px 15px; 
+}
+
+.grid li:nth-child(3) img {
+    width:90px;
+    flex-direction:column;
+    
+}
+.grid li:nth-child(4){
+    grid-area:d;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    padding:24px;
+  
+}
+
+.grid li:nth-child(4) img{ /*LOGO*/
+    position: absolute;
+    top: 55%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    color:rgb(70, 180, 220);
+    width: 33%;
+    text-align: center;
+}
+
+
+.grid li:nth-child(5){
+    grid-area:e;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    padding: 24px;
+   
+}
+.grid li:nth-child(5) img{
+    position: absolute;
+    top: 60%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    color:rgb(70, 180, 220);
+    width: 40%;
+    text-align: center;
+}
+
+
+
+/*미쿠노래들어보기 더많은미쿠알아보기*/
+.mikustamp {
+    width:100vh;
+    margin: 0 auto;
+    display: flex; 
+    justify-content: center;
+    padding: 10px;
+}
+.mikustamp ul {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    padding: 50px;
+    padding-bottom: 100px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.mikustamp ul li img {
+    display: flex;
+}
+.mikustamp ul li p {
+    font-family: "Pixelify Sans", serif;
+    color: rgb(70, 180, 220);
+    font-size: 24px;
+}
+.mikustamp ul li span {
+    font-family: "Noto Sans KR", serif;
+    font-size: 14px;
+    color:rgb(70, 180, 220);
+} 
+
+
+
+
+
+
+
+/*==================MUSIC==============================*/
+
+
+/*==================ROCK===================*/
+
+#rock {
+    width:100%;
+    height:auto;
+    background:#182eba;
+    text-align:center;
+    justify-content: center;
+}
+
+
+#rock h1 {
+    color:white;
+    font-family: "Prompt", serif;
+    font-weight: 400;
+    font-size: 60px;
+}
+
+#rock ul { /*에너지강렬한역동적격렬함+아래텍스트*/
+    width:500px;
+    position:relative;
+    justify-content:space-around;
+    margin:auto;
+    color:rgb(200, 239, 255);
+    display: flex; 
+}
+
+.rocksolid ul li { /*에너지강렬한역동적격렬함*/
+    list-style:none;
+    margin: 16px;
+    border:1px solid skyblue;
+    padding: 10px;
+    height:40px;
+    width:100px;
+    border-radius:20px;
+    justify-content:space-around;
+}
+
+#rock h3 { /*대표작곡가 Deco*27, Neru, Utsu-P, wowaka, Jin P */
+    font-size:16px;
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(200, 239, 255);
+}
+
+
+#rock .rockimg { /*앨범아트*/
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding: 40px;
+    /*grid-template-rows: 200px;*/
+}
+
+.rockimg img { 
+  width:100%;
+  height:auto;
+  object-fit: cover;
+  grid-template-rows: 1fr;
+  margin: 0;
+  padding: 0;
+}
+
+#rock .rocktext {
+    text-align: center;
+    font-size:14px;
+    border:40px;
+    
+}
+#rock .rocktext ul {
+    width: 95%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 100px 42px;
+    
+    
+}
+#rock .rocktext ul li {
+    margin: 0;
+    padding: 0;
+}
+
+.rockhr {
+    border: 0.5px solid rgb(177, 226, 246);
+}
+
+/*--------------오디오플레이어--------------=-==-=-=-=-=-=-=-=-=-=-=*/
+.rock-audio {
+    display: flex;              
+    align-items: center;
+    flex-direction: column;
+    gap: 0px;
+    padding:36px;
+}
+#rock .rock-audio h3 {
+    margin: 0; 
+    padding: 16px;
+    font-size: 28px;
+    font-family: "Doto", serif;
+    color:white;
+}
+
+.rock-audio audio {
+    width: 400px;
+    
+}
+
+/*==================ROCKEND===================*/
+
+
+
+/*==================ELECTRONIC===================*/
+#elec {
+    background:rgb(199, 11, 55);
+    width:100%;
+    height: auto;
+    color:white;
+    text-align:center;
+}
+
+
+#elec h1 {
+    color:white;
+    font-family: "Prompt", serif;
+    font-weight: 400;
+    font-size:60px;
+}
+
+#elec ul { /*신나는흥겨운땐쓰+아래텍스트*/
+    width:500px;
+    position:relative;
+    justify-content:space-around;
+    margin:auto;
+    color:rgb(255, 243, 245);
+    display: flex; 
+}
+
+.elecsolid ul li { 
+    list-style:none;
+    margin: 16px;
+    border:1px solid rgb(255, 243, 245);
+    padding: 10px;
+    height:40px;
+    width:100px;
+    border-radius:20px;
+    justify-content:space-around;
+}
+
+#elec h3 { /*대표작곡가*/
+    font-size:16px;
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(255, 243, 245);
+}
+
+
+#elec .elecimg { /*앨범아트*/
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding: 40px;
+    /*margin-bottom: 40px;*/
+}
+
+.elecimg img { 
+  width:100%;
+  height:auto;
+  object-fit: cover;
+  grid-template-rows: 1fr;
+  margin: 0;
+  padding: 0;
+}
+
+#elec .electext {
+    text-align: center;
+    font-size:14px;
+    border:40px;
+    
+}
+#elec .electext ul {
+    width: 95%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px 42px;
+    grid-template-rows: 1fr;
+    
+}
+#elec .electext ul li {
+    margin: 0;
+    padding: 0;
+}
+
+.elechr {
+    border: 0.5px solid pink;
+}
+
+/*--------------오디오플레이어--------------=-==-=-=-=-=-=-=-=-=-=-=*/
+.elec-audio {
+    display: flex;              
+    align-items: center;
+    flex-direction: column;
+    gap: 0px;
+    padding:36px;
+}
+#elec .elec-audio h3 {
+    margin: 0; 
+    padding: 16px;
+    font-size: 28px;
+    font-family: "Doto", serif;
+    color:white;
+}
+
+.elec-audio audio {
+    width: 400px;
+}
+
+
+
+/*==================ELECTRONIC END===================*/
+
+/*==================CALM===================*/
+
+#calm {
+    background:rgb(53, 197, 187);
+    width:100%;
+    height:auto;
+    color:white;
+    text-align:center;
+}
+
+
+#calm h1 {
+    color:white;
+    font-family: "Prompt", serif;
+    font-weight: 400;
+    font-size:60px;
+}
+
+#calm ul { /*신나는흥겨운땐쓰+아래텍스트*/
+    width:500px;
+    position:relative;
+    justify-content:space-around;
+    margin:auto;
+    color: ivory;
+    display: flex; 
+}
+
+.calmsolid ul li { 
+    list-style:none;
+    margin: 16px;
+    border:1px solid ivory;
+    padding: 10px;
+    height:40px;
+    width:100px;
+    border-radius:20px;
+    justify-content:space-around;
+}
+
+#calm h3 { /*대표작곡가*/
+    font-size:16px;
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: ivory;
+}
+
+
+#calm .calmimg { /*앨범아트*/
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding: 40px;
+}
+
+.calmimg img { 
+  width:100%;
+  height:auto;
+  object-fit: cover;
+  grid-template-rows: 1fr;
+  margin: 0;
+  padding: 0;
+  
+}
+
+#calm .calmtext {
+    text-align: center;
+    font-size:14px;
+    border:40px;
+    
+}
+#calm .calmtext ul {
+    width: 95%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px 42px;
+    grid-template-rows: 1fr;
+    
+}
+#calm .calmtext ul li {
+    margin: 0;
+    padding: 0;
+}
+
+.calm-audio {
+    display: flex;              
+    align-items: center;
+    flex-direction: column;
+    gap: 0px;
+    padding:36px;
+}
+#calm .calm-audio h3 {
+    margin: 0; 
+    padding: 16px;
+    font-size: 28px;
+    font-family: "Doto", serif;
+    color:white;
+}
+
+.calm-audio audio {
+    width: 400px;
+}
+
+.calmhr {
+    border: 0.5px solid white;
+}
+
+/*==================CALM END===================*/
+
+
+/*==================DARK===================*/
+
+#dark {
+    background:rgb(37, 37, 37);
+    width:100%;
+    height:auto;
+    color:white;
+    text-align:center;
+}
+
+#dark h1 {
+    color:white;
+    font-family: "Prompt", serif;
+    font-weight: 400;
+    font-size:60px;
+}
+
+#dark ul { 
+    width:500px;
+    position:relative;
+    justify-content:space-around;
+    margin:auto;
+    color: rgb(241, 241, 241);
+    display: flex; 
+}
+
+.darksolid ul li { 
+    list-style:none;
+    margin: 16px;
+    border:1px solid rgb(211, 211, 211);
+    padding: 10px;
+    height:40px;
+    width:100px;
+    border-radius:20px;
+    justify-content:space-around;
+}
+
+#dark h3 { /*대표작곡가*/
+    font-size:16px;
+    font-family: "Noto Sans KR", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(211, 211, 211);
+}
+
+
+#dark .darkimg { /*앨범아트*/
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding: 40px;
+    
+}
+
+.darkimg img { 
+  width:100%;
+  height:auto;
+  object-fit: cover;
+  grid-template-rows: 1fr;
+  margin: 0;
+  padding: 0;
+}
+
+#dark .darktext {
+    text-align: center;
+    font-size:14px;
+    border:40px;
+    color: rgb(211, 211, 211);
+    
+}
+#dark .darktext ul {
+    width: 95%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px 42px;
+    grid-template-rows: 1fr; 
+    
+}
+#dark .darktext ul li {
+    margin: 0;
+    padding: 0;
+    color: rgb(211, 211, 211);
+}
+
+.darkhr {
+    border: 0.5px solid grey;
+}
+
+/*--------------오디오플레이어--------------=-==-=-=-=-=-=-=-=-=-=-=*/
+.dark-audio {
+    display: flex;              
+    align-items: center;
+    flex-direction: column;
+    gap: 0px;
+    padding:36px;
+}
+#dark .dark-audio h3 {
+    margin: 0; 
+    padding: 16px;
+    font-size: 28px;
+    font-family: "Doto", serif;
+    color:white;
+}
+
+.dark-audio audio {
+    width: 400px;
+    
+}
+
+
+
+
+
+/*==================DARK END===================*/
+/*===========================MUSIC=====================================*/
+
+
+/*===========================CONTENT=====================================*/
+
+
+.cardcontainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+    height: 800px;
+}
+.cardcontainer .hovertext {
+    position: absolute;
+    text-align: center;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+    color:rgb(27, 10, 95)
+}
+.hovertext .eng {
+    font-family: "Prompt", serif;
+}
+.hovertext .kor {
+    font-family: "Noto sans KR", serif;
+    font-size: 24px;
+}
+.cardcontainer:hover .hovertext {
+    opacity: 0;
+}
+
+.cardcontainer ul {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,250px);
+    grid-gap: 50px;
+    width: 900px;
+    height: auto;
+    margin: 100px;
+}
+
+.cardcontainer ul li {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    border: 1px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    font-size: 14px;
+    background: white;
+    transition: transform 0.7s ease;
+    perspective: 500px;
+    position: relative;
+    font-family: "Doto", serif;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+input[type="checkbox"]:checked + .card {
+    transform: rotateY(180deg); 
+}
+
+
+.card {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transform-style: preserve-3d;
+    transition: transform 0.4s ease;
+}
+
+
+.cardcontainer ul li:nth-child(1) {
+    transform: translate(-100px, -80px) rotate(-30deg);
+}
+.cardcontainer ul li:nth-child(2) {
+    transform: translate(-300px, 200px) rotate(30deg);
+}
+.cardcontainer ul li:nth-child(3) {
+    transform: translate(300px, 150px) rotate(10deg);
+}
+.cardcontainer ul li:nth-child(4) {
+    transform: translate(100px, -100px) rotate(40deg);
+}
+.cardcontainer ul li:nth-child(5) {
+    transform: translate(-120px, 50px) rotate(-30deg);
+}
+.cardcontainer ul li:nth-child(6) {
+    transform: translate(-500px, -50px) rotate(-15deg);
+}
+.cardcontainer ul li:nth-child(7) {
+    transform: translate(300px, 10px) rotate(40deg);
+}
+.cardcontainer ul li:nth-child(8) {
+    transform: translate(300px, -300px);
+}
+
+.cardcontainer:hover ul li {
+    transform: translate(0, 0); 
+    transition: transform 0.5s ease; 
+}
+
+.card .front {
+    font-family: "Doto", serif;
+}
+
+
+.card .front,
+.card .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    backface-visibility: hidden; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px;
+    gap: 10px;
+
+}
+.card .back span {
+    font-family: "Pixelify Sans", serif;
+    text-align: center;
+}
+.card .back span {
+    font-family: "Noto sans KR", serif;
+    font-weight: 200;
+    font-size: 11px;
+}
+
+.card .front {
+    background: white;
+    border: 1px solid blue;
+}
+
+.card .back {
+    background: powderblue;
+    border: 1px solid rgb(24, 12, 71);
+    transform: rotateY(180deg); 
+    font-family: "Doto", serif;
+    font-weight: 200;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cardcontainer ul li:nth-child(1) .card .back {
+    background: rgb(220, 238, 244);
+    border: 1px solid darkblue;
+    color: darkblue;
+}
+
+.cardcontainer ul li:nth-child(2) .card .back {
+    background: rgb(255, 237, 240);
+    border: 1px solid rgb(220, 62, 141);
+    color: rgb(169, 20, 94);
+}
+
+.cardcontainer ul li:nth-child(3) .card .back {
+    background: lightyellow;
+    border: 1px solid rgb(169, 126, 19);
+    color: rgb(107, 78, 4);
+}
+.cardcontainer ul li:nth-child(4) .card .back {
+    background: rgb(255, 226, 226);
+    border: 1px solid crimson;
+    color: rgb(167, 10, 41);
+}
+.cardcontainer ul li:nth-child(5) .card .back {
+    background: rgb(255, 238, 198);
+    border: 1px solid orangered;
+    color: orangered;
+}
+.cardcontainer ul li:nth-child(6) .card .back {
+    background: rgb(228, 223, 228);
+    border: 1px solid indigo;
+    color: indigo;
+}
+
+.cardcontainer ul li:nth-child(7) .card .back {
+    background: rgb(230, 243, 242);
+    border: 1px solid rgb(189, 19, 70);
+    color: rgb(189, 19, 70);
+}
+.cardcontainer ul li:nth-child(8) .card .back {
+    background: rgb(236, 239, 236);
+    border: 1px solid darkslategrey;
+    color: darkslategrey;
+}
+
+.cardcontainer ul li img {
+    width: 120px;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*==================FOOTER===================*/
+footer {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:powderblue;
+    gap: 24px;
+    padding: 20px;
+    
+}
+footer .sns {
+    display: flex;
+    gap: 24px;
+}
